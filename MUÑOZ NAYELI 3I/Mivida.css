@@ -1,0 +1,168 @@
+/* ---------------------------------------------------- */
+/* REINICIO BÁSICO Y FUENTE */
+/* ---------------------------------------------------- */
+
+body {
+    /* Define la fuente y un fondo suave */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #050505; /* Azul cielo muy claro */
+    color: #333333;
+    line-height: 1.6;
+}
+
+main {
+    /* Centra el contenido y le da un ancho máximo */
+    max-width: 1000px;
+    margin: 200px auto;
+    padding: 0 20px;
+}
+
+
+.main-header {
+    background-color: #ea7ada; /* Azul marino oscuro */
+    color: rgb(26, 23, 23);
+    padding: 10px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Más espacio entre los enlaces */
+}
+
+.nav-list a {
+    color: #0a0b0b; /* Azul claro para los enlaces */
+    text-decoration: none;
+    font-weight: 600; /* Semi-negrita */
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-list a:hover {
+    background-color: #ea75cf; /* Un azul medio al pasar el ratón */
+    color: rgb(13, 13, 13);
+}
+
+/* ---------------------------------------------------- */
+/* 💖 SECCIÓN PRINCIPAL: PERFIL */
+/* ---------------------------------------------------- */
+
+.seccion-destacada {
+    background-color: rgb(255, 255, 255);
+    padding: 40px;
+    margin-top: 30px;
+    border-radius: 12px;
+    border-left: 5px solid #e675cf; /* Línea decorativa verde agua */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-principal {
+    color: #ea63e3;
+    font-size: 2.5em; /* Título más grande */
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.info-personal h2, .metas-y-pasatiempos h3 {
+    color: rgb(223, 108, 173); /* Títulos secundarios en azul medio */
+    border-bottom: 2px dashed #101111; /* Subrayado punteado */
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+/* Estilo para resaltar información clave */
+.info-personal p strong {
+    color: #de72c1; /* Resalta las palabras en verde agua */
+    font-weight: bold;
+}
+
+/* ---------------------------------------------------- */
+/* IMAGEN Y LISTA DE AFICIONES */
+/* ---------------------------------------------------- */
+
+.perfil-img {
+    border-radius: 50%;
+    border: 6px solid #ff00fb; /* Borde grueso en color dorado */
+    display: block;
+    margin: 30px auto;
+    object-fit: cover; /* Asegura que la imagen se vea bien dentro del círculo */
+    height: 250px; /* Para asegurar el círculo perfecto si el width es 250px */
+}
+
+.lista-aficiones {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 20px;
+}
+
+.lista-aficiones li {
+    padding: 8px 0;
+    border-bottom: 1px dotted #141313;
+    color: #4a4a4a;
+}
+
+.lista-aficiones li::before {
+    content: '⭐'; /* Usa una estrella como marcador de lista */
+    margin-right: 10px;
+    color: #ff00f7; /* Color dorado */
+}
+
+
+
+
+.seccion-galeria {
+    margin-top: 50px;
+    padding: 30px;
+    text-align: center;
+    background-color: #c52aae; /* Fondo azul muy claro para diferenciar */
+    border-radius: 12px;
+}
+
+.titulo-galeria {
+    color: #ef67d4;
+    margin-bottom: 25px;
+}
+
+.contenedor-imagenes {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contenedor-imagenes img {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s ease-in-out, box-shadow 0.4s;
+    object-fit: cover;
+    height: 150px; /* Altura fija para uniformidad */
+}
+
+.contenedor-imagenes img:hover {
+    transform: scale(1.1); /* Efecto de zoom sutil */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------------------------------------------------- */
+/* 📄 PIE DE PÁGINA */
+/* ---------------------------------------------------- */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #0b0b0b;
+    margin-top: 50px;
+    font-size: 0.9em;
+}
+
+footer p {
+    margin: 0;
+}
